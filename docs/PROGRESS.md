@@ -55,13 +55,23 @@ Findings (details also in the skill, section "Game UI"):
   candlestick canvas, coloured text, input, buy/sell posting to Python). The first try lacked `ui_request`; the
   corrected dialog was shown but the result was not observed yet.
 
+**Result of the corrected test (end of 2026-12-06): EA's in-game browser window OPENED** from our dialog button
+(white frame with close button, large browser area) - with no file overrides. But the browser area was solid bright
+green and our server received **no request** (`sys._jp_spike_events` only had the button response). So the widget
+shows, but it did not load `http://127.0.0.1:47291/spike` - likely a URL allow-list, a blocked scheme, or green =
+"no content / not ready".
+
 Next steps:
-1. Re-run `open_test.py` in game, click "Open Trading Terminal". Check `sys._jp_spike_events` for `GET /spike`
-   (page loaded) and `POST /event` (button worked), and take `s4 shot`.
-2. If EA's browser opens our page: build **JP UI Framework** as its own mod/repo (`s4 new UIFramework`):
+1. Find out why the URL didn't load: read `WebBrowserMain.Show/LoadWebpage` + `BrowserControl.Go` again and the
+   client's URL handling; try other URLs in the `url` arg: `https://www.ea.com` (does anything load?),
+   `data:text/html,<h1>hi</h1>`, `file:///...`, `http://localhost:47291/...`; try the `browserId` arg path.
+   Each try = run `open_test.py` with a changed URL, click the button, check `s4 shot` + `sys._jp_spike_events`.
+2. If an online/https page loads but local doesn't: consider whether `BrowserJSEvaluate`/`BrowserSetHTML` can be
+   reached (they need code in the UI) or host the UI page on a public https URL that talks to the local server.
+3. If EA's browser opens our page: build **JP UI Framework** as its own mod/repo (`s4 new UIFramework`):
    local server (fixed port + token), window/route API in Python, HTML/CSS/JS kit (Sims-like theme, buttons, inputs,
    tables, canvas charts), events back to Python on the main thread. Then build the brokerage app on it.
-3. If the browser route fails: fall back to an on-demand custom widget (`onDemandLoad="true"`) only if it can be
+4. If the browser route fails: fall back to an on-demand custom widget (`onDemandLoad="true"`) only if it can be
    added without touching shared files - otherwise discuss options with the user.
 
 ## Test state of the user's game
