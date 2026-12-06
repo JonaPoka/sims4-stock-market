@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 # CurseForge listing drafts (title, thumbnail brief, description, showcase shots)
 CURSEFORGE.md
+*.log

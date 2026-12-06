@@ -10,8 +10,9 @@ def _log_path():
     path = os.path.abspath(__file__)
     while path and not path.lower().endswith(".ts4script"):
         parent = os.path.dirname(path)
-        if parent == path:
-            return os.path.join(os.path.dirname(os.path.abspath(__file__)), _NAME + ".log")
+        if parent == path:  # not running from a .ts4script (tests, tools): keep logs out of the source tree
+            import tempfile
+            return os.path.join(tempfile.gettempdir(), _NAME + ".log")
         path = parent
     return os.path.join(os.path.dirname(path), _NAME + ".log")
 
