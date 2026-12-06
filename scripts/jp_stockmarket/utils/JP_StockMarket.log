@@ -1,0 +1,160 @@
+20:06:05 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:06:30 [ERROR] failed to load
+Traceback (most recent call last):
+  File "scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:08 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:09 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:27 [ERROR] failed to load
+Traceback (most recent call last):
+  File "scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:38 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:40 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:40 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:42 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:43 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:44 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:45 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:47 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:07:47 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:08:21 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:08:22 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:08:23 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:08:23 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:08:31 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
+20:08:33 [ERROR] failed to load
+Traceback (most recent call last):
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\__init__.py", line 5, in <module>
+    from jp_stockmarket import _modinfo, commands, affordances  # noqa: F401  (import = register)
+  File "C:\Users\JonaPoka\Documents\Claude Projects\sims4-stock-market\scripts\jp_stockmarket\commands.py", line 2, in <module>
+    import services
+ModuleNotFoundError: No module named 'services'
+
