@@ -1,0 +1,7 @@
+"""Placeholder for editors only: `s4 build` replaces this file with the real values from mod.json."""
+TITLE = "Stock Market Overhaul"
+NAME = "StockMarket"
+VERSION = "0.0.0"
+AUTHOR = "JonaPoka"
+PAGE_URL = "https://github.com/JonaPoka/sims4-stock-market"
+UPDATE_URL = ""

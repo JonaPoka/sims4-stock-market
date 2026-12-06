@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pie-menu interaction on your own Sim that shows a notification.
+     s="auto": the build assigns fnv64(n) with the high bit set (scripts get it via utils.ids.tuning_id). -->
+<I c="ImmediateSuperInteraction" i="interaction" m="interactions.base.immediate_interaction" n="JP_Interaction_StockMarket_SayHello" s="auto">
+  <V n="_saveable" t="disabled"/>
+  <T n="allow_autonomous">False</T>
+  <L n="basic_extras">
+    <V t="notification">
+      <U n="notification">
+        <V n="dialog" t="single">
+          <V n="single" t="literal">
+            <U n="literal">
+              <V n="text" t="single">
+                <T n="single">{{string:hello_notification_text}}</T>
+              </V>
+              <V n="title" t="enabled">
+                <T n="enabled">{{string:hello_notification_title}}</T>
+              </V>
+            </U>
+          </V>
+        </V>
+      </U>
+    </V>
+  </L>
+  <T n="category">{{tuning:JP_PieMenuCategory_Brand}}</T>
+  <T n="display_name">{{string:say_hello}}</T>
+  <E n="target_type">ACTOR</E>
+  <L n="test_globals">
+    <V t="sim_info">
+      <U n="sim_info">
+        <V n="ages" t="specified">
+          <L n="specified">
+            <E>TEEN</E>
+            <E>YOUNGADULT</E>
+            <E>ADULT</E>
+            <E>ELDER</E>
+          </L>
+        </V>
+        <E n="who">Actor</E>
+      </U>
+    </V>
+  </L>
+</I>
